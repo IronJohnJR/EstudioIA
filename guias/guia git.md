@@ -12,7 +12,15 @@ git config --global init.defaultBranch main
 
 ´´´
 
-*Verificación:* `git config --global --list` no debería mostrar `user.name` ni `user.email`.
+*Verificación:* `git config --global --list` no debería mostrar `user.name` ni `user.email`. Se quita el usuario global con
+
+´´´Bash
+
+git config --global --unset user.name
+git config --global --unset user.email
+
+
+´´´
 
 - Para que Git frene si olvidaste setear autor en un repo nuevo:
 
@@ -32,7 +40,7 @@ Dentro de cada carpeta de repo:
 
 ´´´Bash
 
-git config --local user.name "Tu Nombre"  
+git config --local user.name "Tu Nombre"
 git config --local user.email "tu-correo@ejemplo.com"
 
 ´´´
@@ -45,9 +53,9 @@ En vez de repetir `--local` en 20 repos, podés incluir un archivo según la rut
 
 ´´´Bash
 
-\[includeIf "gitdir:C:/repos/trabajo/"\]  
-path = ~~/.gitconfig-trabajo~~  
-~~\[includeIf "gitdir:C:/repos/personal/"\]~~  
+\[includeIf "gitdir:C:/repos/trabajo/"\]
+path = ~~/.gitconfig-trabajo~~
+~~\[includeIf "gitdir:C:/repos/personal/"\]~~
 ~~path = ~~/.gitconfig-personal
 
 ´´´
@@ -106,7 +114,7 @@ git push -u origin main
 
 ´´´Bash
 
-git remote set-url origin git@github.com:IronJohnJR/EstudioIA.git  
+git remote set-url origin git@github.com:IronJohnJR/EstudioIA.git
 ssh -T [git@github.com](mailto:git@github.com)
 
 ´´´
