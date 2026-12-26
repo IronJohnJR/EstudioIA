@@ -1,0 +1,7 @@
+.~*
+*.code-workspace
+temas/**/*.code-workspace
+**/node_modules
+**/obj
+**/bin
+
